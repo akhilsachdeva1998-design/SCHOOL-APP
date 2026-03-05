@@ -1,0 +1,28 @@
+{
+  "project_info": {
+    "project_number": "509064704082",
+    "project_id": "vijay-school-homework-app",
+    "storage_bucket": "vijay-school-homework-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:509064704082:android:de1b2869dfcd22d5242f8b",
+        "android_client_info": {
+          "package_name": "com.vijayhighschool.app"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnJS0bIxBX2Wyc3B6Q-lgajhAFrXFyVFk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
